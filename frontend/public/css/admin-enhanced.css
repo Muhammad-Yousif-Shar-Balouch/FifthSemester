@@ -1,0 +1,261 @@
+/* Admin Panel Styles - Beautiful Design */
+
+.admin-stat-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+    transition: all 0.3s;
+}
+
+.admin-stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(102, 126, 234, 0.4);
+}
+
+.admin-stat-card:nth-child(2) {
+    background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+    box-shadow: 0 10px 30px rgba(72, 187, 120, 0.3);
+}
+
+.admin-stat-card:nth-child(3) {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    box-shadow: 0 10px 30px rgba(240, 147, 251, 0.3);
+}
+
+.admin-stat-card:nth-child(4) {
+    background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+    box-shadow: 0 10px 30px rgba(250, 112, 154, 0.3);
+}
+
+.admin-stat-card .stat-icon {
+    font-size: 48px;
+    opacity: 0.9;
+}
+
+.admin-stat-card .stat-info h3 {
+    font-size: 36px;
+    margin: 0 0 5px 0;
+    font-weight: 700;
+}
+
+.admin-stat-card .stat-info p {
+    font-size: 16px;
+    margin: 0 0 5px 0;
+    opacity: 0.9;
+}
+
+.admin-stat-card .stat-info small {
+    font-size: 13px;
+    opacity: 0.7;
+}
+
+/* Admin Resource/Booking Rows */
+.admin-resource-row,
+.admin-booking-row,
+.admin-user-row {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    transition: all 0.3s;
+    border-left: 4px solid #667eea;
+}
+
+.admin-resource-row:hover,
+.admin-booking-row:hover,
+.admin-user-row:hover {
+    background: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transform: translateX(5px);
+}
+
+.admin-resource-row .resource-info,
+.admin-booking-row .booking-info,
+.admin-user-row .user-info {
+    flex: 1;
+}
+
+.admin-resource-row h4,
+.admin-booking-row h4,
+.admin-user-row h4 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+    color: #2d3748;
+}
+
+.admin-resource-row p,
+.admin-booking-row p,
+.admin-user-row p {
+    margin: 0 0 5px 0;
+    font-size: 14px;
+    color: #718096;
+}
+
+.admin-resource-row small,
+.admin-booking-row small {
+    font-size: 12px;
+    color: #a0aec0;
+}
+
+.resource-status,
+.booking-status {
+    display: flex;
+    align-items: center;
+}
+
+.status-badge {
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.status-badge.available {
+    background: #c6f6d5;
+    color: #2f855a;
+}
+
+.status-badge.unavailable {
+    background: #fed7d7;
+    color: #c53030;
+}
+
+.status-badge.pending {
+    background: #feebc8;
+    color: #c05621;
+}
+
+.status-badge.confirmed {
+    background: #bee3f8;
+    color: #2c5282;
+}
+
+.status-badge.cancelled {
+    background: #e2e8f0;
+    color: #4a5568;
+}
+
+.resource-actions,
+.booking-actions,
+.user-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-admin {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-admin:hover {
+    background: #5568d3;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-admin.danger {
+    background: #f56565;
+}
+
+.btn-admin.danger:hover {
+    background: #e53e3e;
+}
+
+.user-icon {
+    font-size: 40px;
+    color: #667eea;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 40px;
+    color: #a0aec0;
+    font-size: 16px;
+}
+
+.empty-state i {
+    font-size: 60px;
+    margin-bottom: 15px;
+    display: block;
+    opacity: 0.5;
+}
+
+/* Admin Login Prompt */
+.admin-login-prompt {
+    background: white;
+    padding: 60px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.admin-login-prompt i {
+    display: block;
+    margin-bottom: 20px;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.1);
+        opacity: 0.8;
+    }
+}
+
+.admin-login-prompt h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #2d3748;
+}
+
+.admin-login-prompt p {
+    font-size: 16px;
+    color: #718096;
+    margin-bottom: 25px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .admin-stat-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .admin-resource-row,
+    .admin-booking-row,
+    .admin-user-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .resource-actions,
+    .booking-actions,
+    .user-actions {
+        width: 100%;
+        justify-content: center;
+    }
+}
