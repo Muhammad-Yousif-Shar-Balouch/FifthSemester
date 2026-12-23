@@ -1,5 +1,9 @@
 # 🌍 Community Resource Sharing Platform
 
+<!-- shar-study-guide -->
+> **[Project guide](docs/project-guide.md)** · Architecture diagram, setup notes, verification checklist and [repository screenshot](docs/repository-view.png).
+
+
 A full-stack web application that enables community members to share, discover, and book resources through an interactive map-based interface.
 
 ![Project Status](https://img.shields.io/badge/status-active-success.svg)
